@@ -20,5 +20,9 @@
 * **[Test Auswert01.html öffnen](/gp-x/Auswert01.html)**
 * 
 * **[Test Auswert02.html öffnen](/gp-x/Auswert02.html)**
-   
+* 
+* **[Test Auswert03.html öffnen](/gp-x/Auswert03.html)**
+*    
+* **[Test Auswert04.html öffnen](/gp-x/Auswert04.html)**
+* 
 ---index_Main_29-12-26.md...
