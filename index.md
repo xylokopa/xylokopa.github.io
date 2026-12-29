@@ -2,10 +2,10 @@
 ---
 <style>
   .markdown-body > h1:first-child { display: none; }
-  .container-lg { max-width: 1150px !important; }
+  .container-lg { max-width: 1350px !important; }
   iframe.wetterkarte {
-    width: 1092px !important;
-    height: 538px !important;
+    width: 1200px !important;
+    height: 600px !important;
     border: 1px solid #ccc;
     border-radius: 8px;
     display: block;
