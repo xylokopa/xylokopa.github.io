@@ -5,7 +5,7 @@
   .container-lg { max-width: 1350px !important; }
   iframe.wetterkarte {
     width: 1200px !important;
-    height: 600px !important;
+    height: 765px !important;
     border: 1px solid #ccc;
     border-radius: 8px;
     display: block;
