@@ -16,5 +16,9 @@
 <iframe class="wetterkarte" src="cams261229.html"></iframe>
 
 * **[Testseite Open_ESRI-JSMapnik.html öffnen](/gp-x/Open_ESRI-JSMapnik.html)**
-
+* 
+* **[Test Auswert01.html öffnen](/gp-x/Auswert01.html)**
+* 
+* **[Test Auswert02.html öffnen](/gp-x/Auswert02.html)**
+   
 ---index_Main_29-12-26.md...
