@@ -4,7 +4,7 @@
   .markdown-body > h1:first-child { display: none; }
   .container-lg { max-width: 1350px !important; }
   iframe.wetterkarte {
-    width: 1080px !important;
+    width: 1100px !important;
     height: 770px !important;
     border: 1px solid #ccc;
     border-radius: 8px;
