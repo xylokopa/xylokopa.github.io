@@ -6,7 +6,7 @@
   }
 </style>
 * **[Sommersemester und Wintersemester 2026](Fy-Nance/)** *Projekte*
-<center><iframe src="cams261119.html" width="1000px" height="600px" style="border: 1px solid #ccc; border-radius: 8px"></iframe></center>
+<center><iframe src="cams261119.html" width="90%" height="60%" style="border: 1px solid #ccc; border-radius: 8px"></iframe></center>
 
 ---index_Main_15-12-26.md...
 
