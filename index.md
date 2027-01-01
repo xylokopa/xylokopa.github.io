@@ -15,7 +15,7 @@
 * **[Sommersemester und Wintersemester 2026](Fy-Nance/)** *Projekte*
 <iframe class="wetterkarte" src="cams261229.html"></iframe>
 
-* **[Testseite Open_ESRI-OSMapnik.html öffnen](/gp-x/Open_ESRI-JSMapnik.html)**
+* **[Testseite Open_ESRI-OSMapnik.html öffnen](/gp-x/Open_ESRI-OSMapnik.html)**
 * 
 * **[Test Auswert01.html öffnen](/gp-x/Auswert01.html)**
 * 
